@@ -1,0 +1,158 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #000;
+  color: #fff;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: fixed;
+  width: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,.9), transparent);
+  z-index: 1000;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.nav-links li {
+  cursor: pointer;
+  position: relative;
+}
+*{box-sizing:border-box}
+/* PROFILE DROPDOWN */
+.profile{
+  cursor: pointer;
+  position:relative;
+}
+.profile .dropdown{
+  cursor: pointer;
+  position:absolute;
+  top: calc(100% + 10px);
+  right:0;
+  background-color: rgb(15,5,35);
+  border:1px solid #333;
+  border-radius:10px;
+  min-width:100px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  opacity:0;
+  transform:translateY(-8px);
+  transition:.2s ease;
+}
+.profile:hover .dropdown{
+  opacity:1;
+  pointer-events:auto;
+  transform:translateY(0);
+}
+.profile .dropdown p{
+  margin:0;
+  padding:10px 20px;
+  width:100%;
+  text-align:center;
+  font-size:16px;
+}
+/* NAV DROPDOWNS*/
+.dropdown-parent{
+  position: relative;
+}
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left:0;
+  background-color: rgb(12,4,28);
+  padding:10px;
+  list-style:none;
+  border:1px solid #333;
+  border-radius:10px;
+  min-width:150px;
+  opacity:0;
+  transform:translateY(-8px);
+  transition:.2s ease;
+}
+.dropdown-parent:hover .dropdown-menu {
+  opacity:1;
+  pointer-events:auto;
+  transform:translateY(0);
+}
+.topnav {
+  overflow: hidden;
+  background-color: #e9e9e9;
+}
+.topnav input[type=text] {
+  float: right;
+  border: 20px;
+  font-size: 17px;
+}
+.movies{
+  cursor: pointer;
+}
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 18px;
+}
+.hero {
+  height: 100vh;
+  background: url(https://wallpapercave.com/wp/wp14622429.jpg) center/cover;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+}
+.hero h2 {
+  font-size: 55px;
+  margin: 0;
+}
+.row {
+  padding: 80px 40px 40px;
+}
+.row-header {
+  display: flex;
+  justify-content: space-between;
+}
+.movies {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  margin-top: 15px;
+}
+.movie img {
+  width: 220px;
+  border-radius: 6px;
+  transition: .3s;
+}
+.movie img:hover {
+  transform: scale(1.1);
+}
+.movie p {
+  text-align: center;
+  font-size: 14px;
+}
+.footer {
+  padding: 60px 40px;
+  color: #aaa;
+}
+.footer-title {
+  margin-bottom: 20px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 12px;
+  font-size: 14px;
+}
+.footer-grid span:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.footer-copy {
+  margin-top: 30px;
+  font-size: 13px;
+}
